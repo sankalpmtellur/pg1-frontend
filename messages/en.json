@@ -56,6 +56,15 @@
     "comingSoon": "This experience is coming in a future task.",
     "foundation": "The shared civic shell is ready for this route."
   },
+  "welcome": {
+    "greetingLabel": "A greeting from across India",
+    "headline": "Public services should speak your language.",
+    "description": "A simpler way to reach the help you need.",
+    "continue": "Continue",
+    "chooseLanguage": "Choose your language",
+    "government": "Government of India",
+    "prototype": "A welcoming first step into the pg+1 prototype."
+  },
   "errors": {
     "title": "Something went wrong",
     "description": "We could not load this experience right now. Please try again.",
