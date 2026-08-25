@@ -2,5 +2,69 @@
   "app": {
     "name": "pg+1",
     "tagline": "Citizen-first public grievance platform"
+  },
+  "common": {
+    "home": "Go to home",
+    "tagline": "Citizen-first public grievance platform",
+    "skipToContent": "Skip to main content",
+    "close": "Close",
+    "prototypeDisclaimer": "pg+1 is a hackathon prototype and is not the official Government of India portal."
+  },
+  "civic": {
+    "governmentOfIndia": "Government of India",
+    "bharatSarkar": "भारत सरकार",
+    "publicDigitalInfrastructure": "Public digital infrastructure for every citizen"
+  },
+  "navigation": {
+    "home": "Home",
+    "lodgeGrievance": "Lodge Grievance",
+    "trackGrievance": "Track Grievance",
+    "myGrievances": "My Grievances",
+    "help": "Help",
+    "signIn": "Sign in"
+  },
+  "utilities": {
+    "language": "Language",
+    "theme": "Theme",
+    "accessibility": "Accessibility",
+    "menu": "Open navigation menu"
+  },
+  "accessibility": {
+    "title": "Accessibility options",
+    "increaseText": "Increase text size",
+    "decreaseText": "Decrease text size",
+    "resetText": "Reset text size",
+    "reduceMotion": "Reduce motion",
+    "highContrast": "High contrast"
+  },
+  "footer": {
+    "description": "A clearer, kinder way to understand and navigate public grievance services.",
+    "servicesTitle": "Services",
+    "helpTitle": "Help",
+    "governmentTitle": "Government",
+    "helpCentre": "Help Centre",
+    "accessibility": "Accessibility",
+    "faqs": "FAQs",
+    "contact": "Contact",
+    "aboutCpgrams": "About CPGRAMS",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "policies": "Policies",
+    "officialPortal": "Visit official portal"
+  },
+  "placeholder": {
+    "comingSoon": "This experience is coming in a future task.",
+    "foundation": "The shared civic shell is ready for this route."
+  },
+  "errors": {
+    "title": "Something went wrong",
+    "description": "We could not load this experience right now. Please try again.",
+    "retry": "Try again",
+    "home": "Return home"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "We could not find the page you were looking for.",
+    "home": "Return home"
   }
 }

@@ -31,11 +31,22 @@ const notoMono = Noto_Sans({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://pgplus1.vercel.app"),
   title: {
-    default: "pg+1 | Citizen-first public grievance platform",
+    default: "pg+1 — Citizen-first grievance assistance",
     template: "%s | pg+1",
   },
   description: "A modern, citizen-first public grievance platform for India.",
+  openGraph: {
+    type: "website",
+    siteName: "pg+1",
+    title: "pg+1 — Citizen-first grievance assistance",
+    description: "A modern, citizen-first public grievance platform for India.",
+  },
+  robots: {
+    index: false,
+    follow: false,
+  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {

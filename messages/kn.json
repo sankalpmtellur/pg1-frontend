@@ -2,5 +2,69 @@
   "app": {
     "name": "pg+1",
     "tagline": "ನಾಗರಿಕ-ಕೇಂದ್ರಿತ ಸಾರ್ವಜನಿಕ ಅಹವಾಲು ವೇದಿಕೆ"
+  },
+  "common": {
+    "home": "ಮುಖಪುಟಕ್ಕೆ ಹೋಗಿ",
+    "tagline": "ನಾಗರಿಕ-ಕೇಂದ್ರಿತ ಸಾರ್ವಜನಿಕ ಅಹವಾಲು ವೇದಿಕೆ",
+    "skipToContent": "ಮುಖ್ಯ ವಿಷಯಕ್ಕೆ ಹೋಗಿ",
+    "close": "ಮುಚ್ಚಿ",
+    "prototypeDisclaimer": "pg+1 ಒಂದು ಹ್ಯಾಕಥಾನ್ ಮಾದರಿ; ಇದು ಭಾರತ ಸರ್ಕಾರದ ಅಧಿಕೃತ ಪೋರ್ಟಲ್ ಅಲ್ಲ."
+  },
+  "civic": {
+    "governmentOfIndia": "ಭಾರತ ಸರ್ಕಾರ",
+    "bharatSarkar": "Government of India",
+    "publicDigitalInfrastructure": "ಪ್ರತಿ ನಾಗರಿಕರಿಗಾಗಿ ಸಾರ್ವಜನಿಕ ಡಿಜಿಟಲ್ ಮೂಲಸೌಕರ್ಯ"
+  },
+  "navigation": {
+    "home": "ಮುಖಪುಟ",
+    "lodgeGrievance": "ಅಹವಾಲು ಸಲ್ಲಿಸಿ",
+    "trackGrievance": "ಅಹವಾಲು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ",
+    "myGrievances": "ನನ್ನ ಅಹವಾಲುಗಳು",
+    "help": "ಸಹಾಯ",
+    "signIn": "ಸೈನ್ ಇನ್"
+  },
+  "utilities": {
+    "language": "ಭಾಷೆ",
+    "theme": "ಥೀಮ್",
+    "accessibility": "ಪ್ರವೇಶಸಾಧ್ಯತೆ",
+    "menu": "ನ್ಯಾವಿಗೇಶನ್ ಮೆನು ತೆರೆಯಿರಿ"
+  },
+  "accessibility": {
+    "title": "ಪ್ರವೇಶಸಾಧ್ಯತೆ ಆಯ್ಕೆಗಳು",
+    "increaseText": "ಅಕ್ಷರ ಗಾತ್ರ ಹೆಚ್ಚಿಸಿ",
+    "decreaseText": "ಅಕ್ಷರ ಗಾತ್ರ ಕಡಿಮೆ ಮಾಡಿ",
+    "resetText": "ಅಕ್ಷರ ಗಾತ್ರ ಮರುಹೊಂದಿಸಿ",
+    "reduceMotion": "ಚಲನೆಯನ್ನು ಕಡಿಮೆ ಮಾಡಿ",
+    "highContrast": "ಹೆಚ್ಚಿನ ಕಾಂಟ್ರಾಸ್ಟ್"
+  },
+  "footer": {
+    "description": "ಸಾರ್ವಜನಿಕ ಅಹವಾಲು ಸೇವೆಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಮತ್ತು ಬಳಸಲು ಸರಳವಾದ ಮಾರ್ಗ।",
+    "servicesTitle": "ಸೇವೆಗಳು",
+    "helpTitle": "ಸಹಾಯ",
+    "governmentTitle": "ಸರ್ಕಾರ",
+    "helpCentre": "ಸಹಾಯ ಕೇಂದ್ರ",
+    "accessibility": "ಪ್ರವೇಶಸಾಧ್ಯತೆ",
+    "faqs": "ಸಾಮಾನ್ಯ ಪ್ರಶ್ನೆಗಳು",
+    "contact": "ಸಂಪರ್ಕ",
+    "aboutCpgrams": "CPGRAMS ಕುರಿತು",
+    "privacy": "ಗೌಪ್ಯತೆ",
+    "terms": "ನಿಯಮಗಳು",
+    "policies": "ನೀತಿಗಳು",
+    "officialPortal": "ಅಧಿಕೃತ ಪೋರ್ಟಲ್ ನೋಡಿ"
+  },
+  "placeholder": {
+    "comingSoon": "ಈ ಅನುಭವ ಮುಂದಿನ ಕಾರ್ಯದಲ್ಲಿ ಲಭ್ಯವಾಗಲಿದೆ।",
+    "foundation": "ಈ ಮಾರ್ಗಕ್ಕಾಗಿ ಹಂಚಿಕೆಯ ನಾಗರಿಕ ಶೆಲ್ ಸಿದ್ಧವಾಗಿದೆ।"
+  },
+  "errors": {
+    "title": "ಏನೋ ತಪ್ಪಾಗಿದೆ",
+    "description": "ಈ ಅನುಭವವನ್ನು ಈಗ ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+    "retry": "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ",
+    "home": "ಮುಖಪುಟಕ್ಕೆ ಹಿಂತಿರುಗಿ"
+  },
+  "notFound": {
+    "title": "ಪುಟ ಕಂಡುಬಂದಿಲ್ಲ",
+    "description": "ನೀವು ಹುಡುಕುತ್ತಿರುವ ಪುಟವನ್ನು ಕಂಡುಹಿಡಿಯಲಾಗಲಿಲ್ಲ.",
+    "home": "ಮುಖಪುಟಕ್ಕೆ ಹಿಂತಿರುಗಿ"
   }
 }

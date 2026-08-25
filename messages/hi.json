@@ -2,5 +2,69 @@
   "app": {
     "name": "pg+1",
     "tagline": "नागरिक-प्रथम सार्वजनिक शिकायत मंच"
+  },
+  "common": {
+    "home": "होम पर जाएँ",
+    "tagline": "नागरिक-प्रथम सार्वजनिक शिकायत मंच",
+    "skipToContent": "मुख्य सामग्री पर जाएँ",
+    "close": "बंद करें",
+    "prototypeDisclaimer": "pg+1 एक हैकाथॉन प्रोटोटाइप है और भारत सरकार का आधिकारिक पोर्टल नहीं है।"
+  },
+  "civic": {
+    "governmentOfIndia": "भारत सरकार",
+    "bharatSarkar": "Government of India",
+    "publicDigitalInfrastructure": "हर नागरिक के लिए सार्वजनिक डिजिटल आधारभूत संरचना"
+  },
+  "navigation": {
+    "home": "होम",
+    "lodgeGrievance": "शिकायत दर्ज करें",
+    "trackGrievance": "शिकायत ट्रैक करें",
+    "myGrievances": "मेरी शिकायतें",
+    "help": "सहायता",
+    "signIn": "साइन इन"
+  },
+  "utilities": {
+    "language": "भाषा",
+    "theme": "थीम",
+    "accessibility": "सुगम्यता",
+    "menu": "नेविगेशन मेनू खोलें"
+  },
+  "accessibility": {
+    "title": "सुगम्यता विकल्प",
+    "increaseText": "अक्षर बड़े करें",
+    "decreaseText": "अक्षर छोटे करें",
+    "resetText": "अक्षर आकार रीसेट करें",
+    "reduceMotion": "गतिशीलता कम करें",
+    "highContrast": "उच्च कंट्रास्ट"
+  },
+  "footer": {
+    "description": "सार्वजनिक शिकायत सेवाओं को समझने और उपयोग करने का सरल तरीका।",
+    "servicesTitle": "सेवाएँ",
+    "helpTitle": "सहायता",
+    "governmentTitle": "सरकार",
+    "helpCentre": "सहायता केंद्र",
+    "accessibility": "सुगम्यता",
+    "faqs": "सामान्य प्रश्न",
+    "contact": "संपर्क",
+    "aboutCpgrams": "CPGRAMS के बारे में",
+    "privacy": "गोपनीयता",
+    "terms": "नियम",
+    "policies": "नीतियाँ",
+    "officialPortal": "आधिकारिक पोर्टल देखें"
+  },
+  "placeholder": {
+    "comingSoon": "यह अनुभव भविष्य के कार्य में उपलब्ध होगा।",
+    "foundation": "इस मार्ग के लिए साझा नागरिक शेल तैयार है।"
+  },
+  "errors": {
+    "title": "कुछ गलत हो गया",
+    "description": "यह अनुभव अभी लोड नहीं हो सका। कृपया फिर कोशिश करें।",
+    "retry": "फिर कोशिश करें",
+    "home": "होम पर लौटें"
+  },
+  "notFound": {
+    "title": "पृष्ठ नहीं मिला",
+    "description": "आप जिस पृष्ठ को खोज रहे हैं वह नहीं मिला।",
+    "home": "होम पर लौटें"
   }
 }
