@@ -1,5 +1,11 @@
 import type { Metadata } from "next";
-import { Noto_Sans, Noto_Sans_Kannada, Noto_Serif } from "next/font/google";
+import {
+  Noto_Sans,
+  Noto_Sans_Kannada,
+  Noto_Sans_Tamil,
+  Noto_Sans_Telugu,
+  Noto_Serif,
+} from "next/font/google";
 import type { ReactNode } from "react";
 
 import { GlobalProviders } from "@/providers/global-providers";
@@ -22,6 +28,18 @@ const notoKannada = Noto_Sans_Kannada({
   variable: "--font-noto-kannada",
   display: "swap",
   subsets: ["kannada"],
+});
+
+const notoTamil = Noto_Sans_Tamil({
+  variable: "--font-noto-tamil",
+  display: "swap",
+  subsets: ["tamil"],
+});
+
+const notoTelugu = Noto_Sans_Telugu({
+  variable: "--font-noto-telugu",
+  display: "swap",
+  subsets: ["telugu"],
 });
 
 const notoMono = Noto_Sans({
@@ -53,7 +71,7 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
   return (
     <html lang="en" suppressHydrationWarning>
       <body
-        className={`${notoSans.variable} ${notoSerif.variable} ${notoKannada.variable} ${notoMono.variable} min-h-screen antialiased`}
+        className={`${notoSans.variable} ${notoSerif.variable} ${notoKannada.variable} ${notoTamil.variable} ${notoTelugu.variable} ${notoMono.variable} min-h-screen antialiased`}
       >
         <GlobalProviders>{children}</GlobalProviders>
       </body>
