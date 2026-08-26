@@ -69,7 +69,7 @@ export function MobileNavigation({
             className="absolute right-0 top-0 flex h-full w-[min(22rem,88vw)] flex-col overflow-y-auto bg-background p-5 shadow-2xl"
           >
             <div className="flex items-center justify-between border-b border-border pb-5">
-              <span className="font-display text-xl font-semibold text-primary">pg+1</span>
+              <span className="text-lg font-bold tracking-[-0.035em] text-foreground">CPGRAMS</span>
               <button
                 type="button"
                 aria-label={closeLabel}
@@ -96,7 +96,7 @@ export function MobileNavigation({
             <Link
               href="/signin"
               onClick={() => setOpen(false)}
-              className="mt-5 inline-flex min-h-11 items-center justify-center rounded-lg bg-primary px-4 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90 focus-visible:ring-2 focus-visible:ring-ring"
+              className="mt-5 inline-flex min-h-11 items-center justify-center rounded-lg bg-primary px-4 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary-hover focus-visible:ring-2 focus-visible:ring-ring"
             >
               {signIn}
             </Link>

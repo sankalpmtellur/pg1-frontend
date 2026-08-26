@@ -10,7 +10,7 @@ export default async function NotFound() {
         <p className="type-label text-accent">404</p>
         <h1 className="type-h2 mt-4 text-foreground">{t("title")}</h1>
         <p className="type-body-small mt-4 text-muted-foreground">{t("description")}</p>
-        <Link href="/" className="mt-8 inline-flex min-h-11 items-center justify-center rounded-lg bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground hover:bg-primary/90 focus-visible:ring-2 focus-visible:ring-ring">
+        <Link href="/" className="mt-8 inline-flex min-h-11 items-center justify-center rounded-lg bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground hover:bg-primary-hover focus-visible:ring-2 focus-visible:ring-ring">
           {t("home")}
         </Link>
       </section>

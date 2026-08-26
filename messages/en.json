@@ -1,7 +1,7 @@
 {
   "app": {
-    "name": "pg+1",
-    "tagline": "Citizen-first public grievance platform"
+    "name": "CPGRAMS",
+    "tagline": "Centralized public grievance redress and monitoring system"
   },
   "home": {
     "hero": {
@@ -19,7 +19,7 @@
       "future": "Coming soon",
       "lodge": { "title": "Lodge a grievance", "description": "Tell us what went wrong and submit your complaint." },
       "track": { "title": "Track a grievance", "description": "Check the progress of a complaint you have already submitted." },
-      "ask": { "title": "Ask pg+1", "description": "Get guidance on where to begin. The assistant is being prepared." }
+      "ask": { "title": "Ask CPGRAMS", "description": "Get guidance on where to begin. The assistant is being prepared." }
     },
     "categories": {
       "eyebrow": "COMMON AREAS",
@@ -40,7 +40,7 @@
       }
     },
     "helps": {
-      "eyebrow": "HOW PG+1 HELPS",
+      "eyebrow": "HOW CPGRAMS HELPS",
       "heading": "A clearer way forward",
       "description": "We make the first steps easier to understand, especially when you are not sure where to start.",
       "items": {
@@ -79,7 +79,7 @@
     "helpSection": {
       "eyebrow": "NEED ASSISTANCE?",
       "heading": "Help is available",
-      "description": "Find answers, adjust your experience, or get help using pg+1.",
+      "description": "Find answers, adjust your experience, or get help using CPGRAMS.",
       "items": {
         "help": "Get help",
         "accessibility": "Accessibility options",
@@ -90,10 +90,10 @@
   },
   "common": {
     "home": "Go to home",
-    "tagline": "Citizen-first public grievance platform",
+    "tagline": "Centralized public grievance redress and monitoring system",
     "skipToContent": "Skip to main content",
     "close": "Close",
-    "prototypeDisclaimer": "pg+1 is a hackathon prototype and is not the official Government of India portal."
+    "prototypeDisclaimer": "This CPGRAMS companion interface is a prototype and is not the official Government of India portal."
   },
   "civic": {
     "governmentOfIndia": "Government of India",
@@ -106,7 +106,8 @@
     "trackGrievance": "Track Grievance",
     "myGrievances": "My Grievances",
     "help": "Help",
-    "signIn": "Sign in"
+    "signIn": "Sign in",
+    "primary": "Primary navigation"
   },
   "utilities": {
     "language": "Language",

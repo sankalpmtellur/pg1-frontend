@@ -22,7 +22,7 @@ export function ThemeSwitcher({ label }: Readonly<{ label: string }>) {
   const Icon = activeTheme.icon;
 
   return (
-    <label className="relative inline-flex h-10 items-center rounded-lg border border-border bg-background px-2 text-muted-foreground transition-colors hover:bg-secondary focus-within:ring-2 focus-within:ring-ring">
+    <label className="relative inline-flex h-10 items-center rounded-lg border border-border bg-secondary/35 px-2 text-muted-foreground transition-colors hover:border-primary/40 hover:bg-secondary focus-within:ring-2 focus-within:ring-ring">
       <Icon aria-hidden="true" className="mr-1.5 size-4" />
       <span className="sr-only">{label}</span>
       <select

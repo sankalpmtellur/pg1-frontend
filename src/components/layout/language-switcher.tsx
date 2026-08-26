@@ -9,6 +9,8 @@ const locales = [
   { value: "en", label: "English" },
   { value: "hi", label: "हिन्दी" },
   { value: "kn", label: "ಕನ್ನಡ" },
+  { value: "ta", label: "தமிழ்" },
+  { value: "te", label: "తెలుగు" },
 ] as const;
 
 export function LanguageSwitcher({ label }: Readonly<{ label: string }>) {
@@ -33,7 +35,7 @@ export function LanguageSwitcher({ label }: Readonly<{ label: string }>) {
         aria-label={label}
         value={locale}
         onChange={(event) => changeLocale(event.target.value)}
-        className="h-10 max-w-[7.25rem] appearance-none rounded-lg border border-border bg-background py-2 pl-3 pr-8 text-sm font-medium text-foreground outline-none transition-colors hover:bg-secondary focus-visible:ring-2 focus-visible:ring-ring"
+        className="h-10 max-w-[7.25rem] appearance-none rounded-lg border border-border bg-secondary/35 py-2 pl-3 pr-8 text-sm font-semibold text-foreground outline-none transition-colors hover:border-primary/40 hover:bg-secondary focus-visible:ring-2 focus-visible:ring-ring"
       >
         {locales.map((item) => (
           <option key={item.value} value={item.value}>

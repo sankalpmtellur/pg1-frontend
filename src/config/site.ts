@@ -1,5 +1,5 @@
 export const siteConfig = {
-  name: "pg+1",
-  description: "A citizen-first public grievance platform for India.",
-  supportedLocales: ["en", "hi", "kn"] as const,
+  name: "CPGRAMS",
+  description: "Centralized Public Grievance Redress And Monitoring System for citizens.",
+  supportedLocales: ["en", "hi", "kn", "ta", "te"] as const,
 } as const;

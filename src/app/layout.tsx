@@ -4,7 +4,7 @@ import {
   Noto_Sans_Kannada,
   Noto_Sans_Tamil,
   Noto_Sans_Telugu,
-  Noto_Serif,
+  Plus_Jakarta_Sans,
 } from "next/font/google";
 import type { ReactNode } from "react";
 
@@ -16,12 +16,6 @@ const notoSans = Noto_Sans({
   variable: "--font-noto-sans",
   display: "swap",
   subsets: ["latin", "devanagari"],
-});
-
-const notoSerif = Noto_Serif({
-  variable: "--font-noto-serif",
-  display: "swap",
-  subsets: ["latin"],
 });
 
 const notoKannada = Noto_Sans_Kannada({
@@ -48,18 +42,24 @@ const notoMono = Noto_Sans({
   subsets: ["latin"],
 });
 
+const portalSans = Plus_Jakarta_Sans({
+  variable: "--font-portal-sans",
+  display: "swap",
+  subsets: ["latin"],
+});
+
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://pgplus1.vercel.app"),
   title: {
-    default: "pg+1 — Citizen-first grievance assistance",
-    template: "%s | pg+1",
+    default: "CPGRAMS — Centralized Public Grievance Redress And Monitoring System",
+    template: "%s | CPGRAMS",
   },
-  description: "A modern, citizen-first public grievance platform for India.",
+  description: "Centralized Public Grievance Redress And Monitoring System for citizens.",
   openGraph: {
     type: "website",
-    siteName: "pg+1",
-    title: "pg+1 — Citizen-first grievance assistance",
-    description: "A modern, citizen-first public grievance platform for India.",
+    siteName: "CPGRAMS",
+    title: "CPGRAMS — Centralized Public Grievance Redress And Monitoring System",
+    description: "Centralized Public Grievance Redress And Monitoring System for citizens.",
   },
   robots: {
     index: false,
@@ -69,10 +69,13 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
   return (
-    <html lang="en" data-scroll-behavior="smooth" suppressHydrationWarning>
-      <body
-        className={`${notoSans.variable} ${notoSerif.variable} ${notoKannada.variable} ${notoTamil.variable} ${notoTelugu.variable} ${notoMono.variable} min-h-screen antialiased`}
-      >
+    <html
+      lang="en"
+      data-scroll-behavior="smooth"
+      className={`${portalSans.variable} ${notoSans.variable} ${notoKannada.variable} ${notoTamil.variable} ${notoTelugu.variable} ${notoMono.variable}`}
+      suppressHydrationWarning
+    >
+      <body className="min-h-screen antialiased">
         <GlobalProviders>{children}</GlobalProviders>
       </body>
     </html>

@@ -13,9 +13,7 @@ export function SiteFooter() {
       <div className="mx-auto w-full max-w-7xl px-5 py-12 sm:px-8 lg:px-10">
         <div className="grid gap-10 lg:grid-cols-[1.5fr_repeat(3,1fr)] lg:gap-8">
           <div className="max-w-sm">
-            <Link href="/" className="font-display text-2xl font-semibold tracking-[-0.04em] text-primary">
-              pg<span className="text-accent">+1</span>
-            </Link>
+            <Link href="/" className="text-xl font-bold tracking-[-0.035em] text-foreground">CPGRAMS</Link>
             <p className="mt-4 text-sm leading-6 text-muted-foreground">{t("description")}</p>
           </div>
           <FooterGroup title={t("servicesTitle")} links={[

@@ -33,7 +33,7 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
-  --font-sans: var(--font-noto-sans), var(--font-noto-kannada), var(--font-noto-tamil), var(--font-noto-telugu);
+  --font-sans: var(--font-portal-sans), var(--font-noto-sans), var(--font-noto-kannada), var(--font-noto-tamil), var(--font-noto-telugu);
   --font-display: var(--font-display-face);
   --font-mono: var(--font-mono-face);
   --radius-sm: calc(var(--radius) * 0.6);
@@ -73,7 +73,7 @@
   --input: oklch(0.88 0.022 250);
   --ring: var(--focus);
   --radius: 0.65rem;
-  --font-display-face: var(--font-noto-serif), var(--font-noto-sans), var(--font-noto-kannada), var(--font-noto-tamil), var(--font-noto-telugu), Georgia, serif;
+  --font-display-face: var(--font-portal-sans), var(--font-noto-sans), var(--font-noto-kannada), var(--font-noto-tamil), var(--font-noto-telugu), system-ui, sans-serif;
   --font-mono-face: var(--font-noto-mono), "SFMono-Regular", Consolas, monospace;
 }
 
@@ -185,6 +185,10 @@
 
   .font-telugu {
     font-family: var(--font-noto-telugu);
+  }
+
+  .font-welcome {
+    font-family: var(--font-noto-sans), var(--font-noto-kannada), var(--font-noto-tamil), var(--font-noto-telugu);
   }
 }
 

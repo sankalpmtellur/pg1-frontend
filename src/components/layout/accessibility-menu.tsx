@@ -1,6 +1,7 @@
 "use client";
 
-import { Accessibility, Minus, Plus, RotateCcw, X } from "lucide-react";
+import { Eye, Minus, Plus, RotateCcw, X } from "lucide-react";
+import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useEffect, useState, useSyncExternalStore } from "react";
 
 type TextScale = "small" | "default" | "large";
@@ -37,6 +38,7 @@ export function AccessibilityMenu({
   };
 }>) {
   const [open, setOpen] = useState(false);
+  const reducedMotion = useReducedMotion();
   const textScale = useSyncExternalStore(subscribePreferences, getTextScale, () => "default");
   const reduceMotion = useSyncExternalStore(
     subscribePreferences,
@@ -82,20 +84,26 @@ export function AccessibilityMenu({
         type="button"
         aria-expanded={open}
         aria-controls="accessibility-panel"
+        aria-label={labels.button}
         onClick={() => setOpen((value) => !value)}
         className="inline-flex h-10 items-center gap-2 rounded-lg border border-border bg-background px-3 text-sm font-medium text-foreground transition-colors hover:bg-secondary focus-visible:ring-2 focus-visible:ring-ring"
       >
-        <Accessibility aria-hidden="true" className="size-4 text-primary" />
+        <Eye aria-hidden="true" className="size-4 text-primary" />
         <span className="hidden 2xl:inline">{labels.button}</span>
       </button>
 
-      {open ? (
-        <div
-          id="accessibility-panel"
-          role="dialog"
-          aria-label={labels.title}
-          className="absolute right-0 top-12 z-50 w-[min(20rem,calc(100vw-2rem))] rounded-xl border border-border bg-popover p-4 text-popover-foreground shadow-lg"
-        >
+      <AnimatePresence>
+        {open ? (
+          <motion.div
+            id="accessibility-panel"
+            role="dialog"
+            aria-label={labels.title}
+            initial={{ opacity: 0, y: -6, scale: 0.98 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            exit={{ opacity: 0, y: -4, scale: 0.99 }}
+            transition={{ duration: reducedMotion ? 0.01 : 0.16, ease: "easeOut" }}
+            className="absolute right-0 top-12 z-50 w-[min(20rem,calc(100vw-2rem))] rounded-xl border border-border bg-popover p-4 text-popover-foreground shadow-lg"
+          >
           <div className="flex items-center justify-between gap-4 border-b border-border pb-3">
             <h2 className="text-sm font-semibold">{labels.title}</h2>
             <button
@@ -159,8 +167,9 @@ export function AccessibilityMenu({
               />
             </label>
           </div>
-        </div>
-      ) : null}
+          </motion.div>
+        ) : null}
+      </AnimatePresence>
     </div>
   );
 }

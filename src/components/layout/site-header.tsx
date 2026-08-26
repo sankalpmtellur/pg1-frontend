@@ -37,21 +37,24 @@ export function SiteHeader() {
   return (
     <>
       <GovernmentStrip />
-      <header className="sticky top-0 z-40 border-b border-border/80 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/80">
+      <header className="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/88">
         <div className="mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10">
           <div className="flex min-h-[4.5rem] items-center justify-between gap-3">
             <Link href="/" aria-label={tCommon("home")} className="flex min-w-0 items-center gap-3">
-              <span className="font-display text-2xl font-semibold tracking-[-0.04em] text-primary sm:text-3xl">
-                pg<span className="text-accent">+1</span>
+              <span data-logo-slot="cpgrams" className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-primary text-xs font-bold tracking-[-0.04em] text-primary-foreground">
+                CP
               </span>
-              <span className="hidden max-w-[11rem] border-l border-border pl-3 text-xs leading-4 text-muted-foreground sm:block">
-                {tCommon("tagline")}
+              <span className="min-w-0">
+                <span className="block text-lg font-bold tracking-[-0.035em] text-foreground sm:text-xl">CPGRAMS</span>
+                <span className="hidden max-w-[15rem] text-[0.65rem] leading-4 text-muted-foreground sm:block">
+                  {tCommon("tagline")}
+                </span>
               </span>
             </Link>
 
             <div className="hidden items-center gap-4 xl:flex">
-              <DesktopNavigation items={items} />
-              <div className="flex items-center gap-2 border-l border-border pl-4">
+              <DesktopNavigation items={items} label={tNav("primary")} />
+              <div className="flex items-center gap-2 border-l border-border pl-5">
                 <LanguageSwitcher label={tUtility("language")} />
                 <ThemeSwitcher label={tUtility("theme")} />
                 <AccessibilityMenu labels={accessibilityLabels} />

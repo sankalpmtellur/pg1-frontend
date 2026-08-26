@@ -6,8 +6,8 @@ import { useLocale } from "next-intl";
 import { useEffect, useState } from "react";
 
 const greetings = [
-  { text: "Namaste", fontClass: "font-sans" },
-  { text: "नमस्ते", fontClass: "font-sans" },
+  { text: "Namaste", fontClass: "font-welcome" },
+  { text: "नमस्ते", fontClass: "font-welcome" },
   { text: "ನಮಸ್ಕಾರ", fontClass: "font-kannada" },
   { text: "வணக்கம்", fontClass: "font-tamil" },
   { text: "నమస్కారం", fontClass: "font-telugu" },

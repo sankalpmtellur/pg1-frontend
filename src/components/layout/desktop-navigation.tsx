@@ -8,11 +8,11 @@ type NavigationItem = Readonly<{
   label: string;
 }>;
 
-export function DesktopNavigation({ items }: Readonly<{ items: readonly NavigationItem[] }>) {
+export function DesktopNavigation({ items, label }: Readonly<{ items: readonly NavigationItem[]; label: string }>) {
   const pathname = usePathname();
 
   return (
-    <nav aria-label="Primary navigation" className="hidden items-center gap-1 xl:flex">
+    <nav aria-label={label} className="hidden items-center gap-1 xl:flex">
       {items.map((item) => (
         <Link
           key={item.href}
