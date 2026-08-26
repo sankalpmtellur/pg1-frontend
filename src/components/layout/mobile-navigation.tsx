@@ -1,6 +1,6 @@
 "use client";
 
-import { Link } from "@/i18n/navigation";
+import { Link, usePathname } from "@/i18n/navigation";
 import { Menu, X } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
 
@@ -23,6 +23,7 @@ export function MobileNavigation({
   children: ReactNode;
 }>) {
   const [open, setOpen] = useState(false);
+  const pathname = usePathname();
 
   useEffect(() => {
     if (!open) return;
@@ -84,7 +85,8 @@ export function MobileNavigation({
                   key={item.href}
                   href={item.href}
                   onClick={() => setOpen(false)}
-                  className="rounded-lg px-3 py-3 text-base font-medium hover:bg-secondary focus-visible:ring-2 focus-visible:ring-ring"
+                  aria-current={pathname === item.href ? "page" : undefined}
+                  className={pathname === item.href ? "rounded-lg border-l-2 border-primary bg-secondary px-3 py-3 text-base font-semibold text-foreground focus-visible:ring-2 focus-visible:ring-ring" : "rounded-lg px-3 py-3 text-base font-medium hover:bg-secondary focus-visible:ring-2 focus-visible:ring-ring"}
                 >
                   {item.label}
                 </Link>

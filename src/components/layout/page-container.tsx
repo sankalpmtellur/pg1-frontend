@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import type { ComponentProps, ReactNode } from "react";
 
 import { cn } from "@/lib/utils";
 
@@ -12,6 +12,11 @@ export function PageContainer({
 export function PageSection({
   children,
   className,
-}: Readonly<{ children: ReactNode; className?: string }>) {
-  return <section className={cn("py-12 sm:py-16", className)}>{children}</section>;
+  ...props
+}: Readonly<ComponentProps<"section">>) {
+  return (
+    <section {...props} className={cn("py-12 sm:py-16", className)}>
+      {children}
+    </section>
+  );
 }

@@ -87,6 +87,7 @@
 
   html {
     @apply font-sans;
+    scroll-behavior: smooth;
     text-rendering: optimizeLegibility;
   }
 
@@ -145,6 +146,18 @@
 
   .type-caption {
     @apply text-xs leading-5 text-muted-foreground;
+  }
+
+  .font-kannada {
+    font-family: var(--font-noto-kannada);
+  }
+
+  .font-tamil {
+    font-family: var(--font-noto-tamil);
+  }
+
+  .font-telugu {
+    font-family: var(--font-noto-telugu);
   }
 
 }

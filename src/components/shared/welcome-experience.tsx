@@ -5,7 +5,13 @@ import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useLocale } from "next-intl";
 import { useEffect, useState } from "react";
 
-const greetings = ["Namaste", "नमस्ते", "ನಮಸ್ಕಾರ", "வணக்கம்", "నమస్కారం"] as const;
+const greetings = [
+  { text: "Namaste", fontClass: "font-sans" },
+  { text: "नमस्ते", fontClass: "font-sans" },
+  { text: "ನಮಸ್ಕಾರ", fontClass: "font-kannada" },
+  { text: "வணக்கம்", fontClass: "font-tamil" },
+  { text: "నమస్కారం", fontClass: "font-telugu" },
+] as const;
 
 export function WelcomeExperience({ accessibleLabel }: Readonly<{ accessibleLabel: string }>) {
   const locale = useLocale();
@@ -30,20 +36,17 @@ export function WelcomeExperience({ accessibleLabel }: Readonly<{ accessibleLabe
   return (
     <main className="flex min-h-[100dvh] items-center justify-center overflow-hidden bg-black text-white">
       <h1 className="sr-only">{accessibleLabel}</h1>
-      <div
-        aria-hidden="true"
-        className="relative flex h-[clamp(4.5rem,16vw,8rem)] w-full max-w-[min(90vw,56rem)] items-center justify-center overflow-hidden text-center"
-      >
+      <div aria-hidden="true" className="relative flex min-h-[clamp(7rem,20vw,12rem)] w-full max-w-[min(90vw,56rem)] items-center justify-center overflow-visible px-4 text-center">
         <AnimatePresence initial={false} mode="wait">
           <motion.p
-            key={greetings[greetingIndex]}
+            key={greetings[greetingIndex].text}
             initial={reducedMotion ? { opacity: 0 } : { opacity: 0, rotateX: -90, y: 20 }}
             animate={{ opacity: 1, rotateX: 0, y: 0 }}
             exit={reducedMotion ? { opacity: 0 } : { opacity: 0, rotateX: 90, y: -20 }}
             transition={{ duration: reducedMotion ? 0.01 : 0.26, ease: "easeOut" }}
-            className="absolute inset-0 flex items-center justify-center px-4 font-sans text-[clamp(3rem,8vw,7.5rem)] font-semibold leading-none tracking-[-0.045em]"
+            className={`absolute inset-0 flex items-center justify-center py-4 text-[clamp(3rem,8vw,7.5rem)] font-semibold leading-[1.3] tracking-[-0.045em] ${greetings[greetingIndex].fontClass}`}
           >
-            {greetings[greetingIndex]}
+            {greetings[greetingIndex].text}
           </motion.p>
         </AnimatePresence>
       </div>

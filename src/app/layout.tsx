@@ -69,7 +69,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" data-scroll-behavior="smooth" suppressHydrationWarning>
       <body
         className={`${notoSans.variable} ${notoSerif.variable} ${notoKannada.variable} ${notoTamil.variable} ${notoTelugu.variable} ${notoMono.variable} min-h-screen antialiased`}
       >

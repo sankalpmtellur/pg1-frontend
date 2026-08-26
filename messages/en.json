@@ -3,6 +3,90 @@
     "name": "pg+1",
     "tagline": "Citizen-first public grievance platform"
   },
+  "home": {
+    "hero": {
+      "eyebrow": "PUBLIC GRIEVANCE SERVICES",
+      "title": "How can we help you today?",
+      "description": "Raise a public grievance, track an existing complaint, or get help understanding where to go.",
+      "noteLabel": "A simpler starting point",
+      "note": "Describe your issue in everyday language. We will help you find the right next step."
+    },
+    "actions": {
+      "eyebrow": "START HERE",
+      "heading": "Choose what you need",
+      "description": "Use one of these services to take the next step.",
+      "open": "Open service",
+      "lodge": { "title": "Lodge a grievance", "description": "Tell us what went wrong and submit your complaint." },
+      "track": { "title": "Track a grievance", "description": "Check the progress of a complaint you have already submitted." },
+      "ask": { "title": "Ask pg+1", "description": "Get guidance on where to begin. The assistant is being prepared." }
+    },
+    "categories": {
+      "eyebrow": "COMMON AREAS",
+      "heading": "What is your grievance about?",
+      "description": "These examples can help you think about where your issue belongs.",
+      "disclaimer": "This is a helpful guide, not a complete or official CPGRAMS category list.",
+      "items": {
+        "pension": "Pension",
+        "banking": "Banking and financial services",
+        "railways": "Railways",
+        "postal": "Postal services",
+        "telecom": "Telecom",
+        "roads": "Roads and transport",
+        "education": "Education",
+        "health": "Health services",
+        "schemes": "Government schemes",
+        "other": "Other public services"
+      }
+    },
+    "helps": {
+      "eyebrow": "HOW PG+1 HELPS",
+      "heading": "A clearer way forward",
+      "description": "We make the first steps easier to understand, especially when you are not sure where to start.",
+      "items": {
+        "understand": { "title": "Understand", "description": "Tell us your issue in simple language." },
+        "guide": { "title": "Guide", "description": "We help you understand the right next step." },
+        "follow": { "title": "Follow", "description": "Track your grievance and understand its status." }
+      }
+    },
+    "process": {
+      "eyebrow": "THE PROCESS",
+      "heading": "From concern to response",
+      "description": "A simple four-step path for raising and following a public grievance.",
+      "steps": {
+        "tell": { "title": "Tell us your problem", "description": "Share what happened and where it happened." },
+        "submit": { "title": "Submit your grievance", "description": "Review the details and send your complaint." },
+        "track": { "title": "Track its progress", "description": "Return to see updates as your grievance moves forward." },
+        "review": { "title": "Review the response", "description": "Read the response and understand what happens next." }
+      }
+    },
+    "track": {
+      "heading": "Already submitted a grievance?",
+      "description": "Track its current status with the details from your submission.",
+      "cta": "Track grievance"
+    },
+    "notices": {
+      "eyebrow": "BEFORE YOU BEGIN",
+      "heading": "Important information",
+      "description": "A few general reminders can help you choose the right service and prepare your grievance.",
+      "prototype": "Prototype information",
+      "items": {
+        "scope": { "title": "What can be submitted?", "description": "Use this service for concerns about public services or government departments." },
+        "otherService": { "title": "When should you use another service?", "description": "Some requests have a dedicated department or portal. Check the available guidance first." },
+        "beforeSubmit": { "title": "Know before submitting", "description": "Keep relevant dates, reference numbers and supporting details ready." }
+      }
+    },
+    "helpSection": {
+      "eyebrow": "NEED ASSISTANCE?",
+      "heading": "Help is available",
+      "description": "Find answers, adjust your experience, or get help using pg+1.",
+      "items": {
+        "help": "Get help",
+        "accessibility": "Accessibility options",
+        "faqs": "Frequently asked questions",
+        "language": "Language assistance"
+      }
+    }
+  },
   "common": {
     "home": "Go to home",
     "tagline": "Citizen-first public grievance platform",
