@@ -9,7 +9,7 @@ export function SiteFooter() {
   const tCommon = useTranslations("common");
 
   return (
-    <footer className="border-t border-border bg-secondary/45">
+    <footer className="border-t border-border bg-secondary/55">
       <div className="mx-auto w-full max-w-7xl px-5 py-12 sm:px-8 lg:px-10">
         <div className="grid gap-10 lg:grid-cols-[1.5fr_repeat(3,1fr)] lg:gap-8">
           <div className="max-w-sm">

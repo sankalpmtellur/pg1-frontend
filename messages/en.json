@@ -16,6 +16,7 @@
       "heading": "Choose what you need",
       "description": "Use one of these services to take the next step.",
       "open": "Open service",
+      "future": "Coming soon",
       "lodge": { "title": "Lodge a grievance", "description": "Tell us what went wrong and submit your complaint." },
       "track": { "title": "Track a grievance", "description": "Check the progress of a complaint you have already submitted." },
       "ask": { "title": "Ask pg+1", "description": "Get guidance on where to begin. The assistant is being prepared." }

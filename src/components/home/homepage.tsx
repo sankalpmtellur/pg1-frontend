@@ -61,7 +61,7 @@ export async function HomePage() {
               <h1 className="type-display mt-5 max-w-3xl text-foreground">{t("hero.title")}</h1>
               <p className="type-body-large mt-6 max-w-2xl text-muted-foreground">{t("hero.description")}</p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-                <Link href="/grievance/new" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-primary px-5 text-base font-semibold text-primary-foreground shadow-sm transition-colors hover:bg-primary/90 focus-visible:ring-2 focus-visible:ring-ring">
+                <Link href="/grievance/new" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-primary px-5 text-base font-semibold text-primary-foreground shadow-sm transition-colors hover:bg-primary-hover focus-visible:ring-2 focus-visible:ring-ring">
                   {t("actions.lodge.title")}
                   <ArrowRight aria-hidden="true" className="size-4" />
                 </Link>
@@ -84,11 +84,13 @@ export async function HomePage() {
           <div className="mt-8 grid gap-4 lg:grid-cols-3">
             {actions.map((action) => {
               const Icon = action.icon;
+              const isAssistant = action.key === "ask";
               return (
-                <Link key={action.key} href={action.href} className="group flex min-h-52 flex-col border border-border bg-card p-6 shadow-sm transition-[border-color,box-shadow,transform] hover:-translate-y-0.5 hover:border-primary/50 hover:shadow-md focus-visible:ring-2 focus-visible:ring-ring">
-                  <span className="flex size-11 items-center justify-center rounded-lg bg-secondary text-primary"><Icon aria-hidden="true" className="size-5" /></span>
+                <Link key={action.key} href={action.href} className={`group flex min-h-52 flex-col border p-6 shadow-sm transition-[border-color,box-shadow,transform] hover:-translate-y-0.5 hover:shadow-md focus-visible:ring-2 focus-visible:ring-ring ${isAssistant ? "border-accent/35 bg-accent/10 hover:border-accent/60" : "border-border bg-card hover:border-primary/50"}`}>
+                  <span className={`flex size-11 items-center justify-center rounded-lg text-primary ${isAssistant ? "bg-accent/20" : "bg-secondary"}`}><Icon aria-hidden="true" className="size-5" /></span>
                   <span className="mt-6 text-xl font-semibold text-foreground">{t(`actions.${action.key}.title`)}</span>
                   <span className="mt-2 text-sm leading-6 text-muted-foreground">{t(`actions.${action.key}.description`)}</span>
+                  {isAssistant ? <span className="mt-4 w-fit rounded-md bg-background/70 px-2 py-1 text-xs font-semibold text-secondary-foreground">{t("actions.future")}</span> : null}
                   <span className="mt-auto flex items-center gap-1 pt-6 text-sm font-semibold text-primary">{t("actions.open")}<ChevronRight aria-hidden="true" className="size-4 transition-transform group-hover:translate-x-0.5" /></span>
                 </Link>
               );
@@ -119,11 +121,11 @@ export async function HomePage() {
         </PageContainer>
       </PageSection>
 
-      <PageSection aria-labelledby="process-heading" className="border-y border-border bg-primary text-primary-foreground">
+      <PageSection aria-labelledby="process-heading" className="border-y border-border bg-secondary/65">
         <PageContainer>
-          <div className="max-w-2xl"><p className="type-label text-primary-foreground/70">{t("process.eyebrow")}</p><h2 id="process-heading" className="type-h2 mt-4 text-primary-foreground">{t("process.heading")}</h2><p className="type-body mt-4 text-primary-foreground/75">{t("process.description")}</p></div>
+          <div className="max-w-2xl"><p className="type-label text-primary">{t("process.eyebrow")}</p><h2 id="process-heading" className="type-h2 mt-4 text-foreground">{t("process.heading")}</h2><p className="type-body mt-4 text-muted-foreground">{t("process.description")}</p></div>
           <div className="mt-10 grid gap-8 md:grid-cols-4 md:gap-4">
-            {(["tell", "submit", "track", "review"] as const).map((key, index) => <div key={key} className="relative border-t border-primary-foreground/30 pt-5 md:pr-5"><span className="font-mono text-sm font-semibold text-accent">0{index + 1}</span><h3 className="mt-3 text-lg font-semibold">{t(`process.steps.${key}.title`)}</h3><p className="mt-2 text-sm leading-6 text-primary-foreground/70">{t(`process.steps.${key}.description`)}</p>{index < 3 ? <ArrowRight aria-hidden="true" className="absolute right-0 top-5 hidden size-4 text-primary-foreground/45 md:block" /> : null}</div>)}
+            {(["tell", "submit", "track", "review"] as const).map((key, index) => <div key={key} className="relative border-t border-primary/20 pt-5 md:pr-5"><span className="font-mono text-sm font-semibold text-primary">0{index + 1}</span><h3 className="mt-3 text-lg font-semibold text-foreground">{t(`process.steps.${key}.title`)}</h3><p className="mt-2 text-sm leading-6 text-muted-foreground">{t(`process.steps.${key}.description`)}</p>{index < 3 ? <ArrowRight aria-hidden="true" className="absolute right-0 top-5 hidden size-4 text-primary/45 md:block" /> : null}</div>)}
           </div>
         </PageContainer>
       </PageSection>

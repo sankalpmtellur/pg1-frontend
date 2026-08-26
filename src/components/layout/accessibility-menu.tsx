@@ -94,7 +94,7 @@ export function AccessibilityMenu({
           id="accessibility-panel"
           role="dialog"
           aria-label={labels.title}
-          className="absolute right-0 top-12 z-50 w-[min(20rem,calc(100vw-2rem))] rounded-xl border border-border bg-popover p-4 text-popover-foreground shadow-xl"
+          className="absolute right-0 top-12 z-50 w-[min(20rem,calc(100vw-2rem))] rounded-xl border border-border bg-popover p-4 text-popover-foreground shadow-lg"
         >
           <div className="flex items-center justify-between gap-4 border-b border-border pb-3">
             <h2 className="text-sm font-semibold">{labels.title}</h2>
